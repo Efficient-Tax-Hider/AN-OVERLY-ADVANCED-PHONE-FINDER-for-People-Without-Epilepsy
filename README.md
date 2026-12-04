@@ -1,5 +1,7 @@
 # Phone Finder
 
+![Phone Finder app screenshot](phone-finder-screenshot.png)
+
 Open this folder in Android Studio. The app uses the supplied artwork and audio, and supports English and Hebrew via INFO. The alarm stops when the app leaves the foreground. The flashlight does not require camera permission.
 
 Prebuilt APK: `PhoneFinder.apk`.
