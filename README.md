@@ -4,6 +4,6 @@ Open this folder in Android Studio. The app uses the supplied artwork and audio,
 
 Prebuilt APK: `PhoneFinder.apk`.
 
-This is proprietary software. It is published for viewing only; copying,
-redistribution, modification, commercial use, or sale requires prior written
-permission. See [LICENSE](LICENSE).
+You may share and publish complete, unmodified copies of the source and APK.
+Modification, derivative works, and commercial use or sale are not permitted.
+See [LICENSE](LICENSE).
